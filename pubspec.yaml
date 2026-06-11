@@ -1,0 +1,47 @@
+name: gezi_app
+description: Yakınındaki gezi yerlerini keşfet ve rota planla.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Harita ve konum
+  google_maps_flutter: ^2.6.0
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+
+
+  # Yerel veritabanı
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # UI
+  flutter_rating_bar: ^4.0.1
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  lottie: ^3.0.0
+
+  # Yardımcılar
+  permission_handler: ^11.3.1
+  url_launcher: ^6.2.6
+  share_plus: ^9.0.0
+  intl: ^0.19.0
+  http: ^0.13.6
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
