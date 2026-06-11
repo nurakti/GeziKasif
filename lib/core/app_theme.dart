@@ -136,7 +136,7 @@ class AppTheme {
 
 
 class AppConstants {
-  static const String googleApiKey = 'AIzaSyCyA4mtUOoeIp47Aek2wETu9PXLl6iMjnU';
+  static const String googleApiKey = 'API KEY ÇIKARTILMIŞTIR!!!';
 
   // Varsayılan arama yarıçapı (metre)
   static const int defaultRadius = 5000;

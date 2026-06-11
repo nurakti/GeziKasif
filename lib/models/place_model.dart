@@ -1,15 +1,13 @@
-
-
 class PlaceModel {
   final String placeId;
   final String name;
   final String address;
   final double lat;
   final double lng;
-  final double rating; 
+  final double rating;
   final int userRatingsTotal;
   final String? photoRef; // Google Places photo_reference
-  final List<String> types; 
+  final List<String> types;
   final bool isOpen;
   double? distanceKm; // Kullanıcıya olan mesafe
   bool isFavorite;
@@ -80,27 +78,27 @@ class PlaceModel {
 
   /// SQLite'a kayıt için Map
   Map<String, dynamic> toDb() => {
-    'place_id': placeId,
-    'name': name,
-    'address': address,
-    'lat': lat,
-    'lng': lng,
-    'rating': rating,
-    'user_ratings_total': userRatingsTotal,
-    'photo_ref': photoRef,
-    'types': types.join(','),
-    'is_open': isOpen ? 1 : 0,
-    'is_favorite': isFavorite ? 1 : 0,
-    'website': website,
-    'phone_number': phoneNumber,
-    'opening_hours': openingHours,
-  };
+        'place_id': placeId,
+        'name': name,
+        'address': address,
+        'lat': lat,
+        'lng': lng,
+        'rating': rating,
+        'user_ratings_total': userRatingsTotal,
+        'photo_ref': photoRef,
+        'types': types.join(','),
+        'is_open': isOpen ? 1 : 0,
+        'is_favorite': isFavorite ? 1 : 0,
+        'website': website,
+        'phone_number': phoneNumber,
+        'opening_hours': openingHours,
+      };
 
   // Harita için fotoğraf URL'i
   String? get photoUrl => photoRef != null
       ? 'https://maps.googleapis.com/maps/api/place/photo'
-            '?maxwidth=800&photo_reference=$photoRef'
-            '&key=AIzaSyCyA4mtUOoeIp47Aek2wETu9PXLl6iMjnU'
+          '?maxwidth=800&photo_reference=$photoRef'
+          '&key=API KEY ÇIKARTILMIŞTIR!!!'
       : null;
 
   String get primaryType {

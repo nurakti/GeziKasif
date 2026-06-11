@@ -8,7 +8,7 @@ import GoogleMaps  // ← bunu ekle
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
-    GMSServices.provideAPIKey("AIzaSyCyA4mtUOoeIp47Aek2wETu9PXLl6iMjnU")  
+    GMSServices.provideAPIKey("API KEY ÇIKARTILMIŞTIR!!!") 
     GeneratedPluginRegistrant.register(with: self)
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }
